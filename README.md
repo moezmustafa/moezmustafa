@@ -43,13 +43,16 @@
 
 | | Project | The pitch |
 |---|---|---|
+| ☸️ | [**kube-cost-lens**](https://github.com/moezmustafa/kube-cost-lens) | See what each Kubernetes namespace costs and how much of it sits idle. Zero-dependency CLI + dashboard |
+| 🎤 | [**cfp-kit**](https://github.com/moezmustafa/cfp-kit) | Fair CFP review scoring and an agenda + speakers site generator, built from running real conferences |
 | 💬 | [**DocDialogue**](https://github.com/moezmustafa/DocDialogue) | Talk to your PDFs and they talk back (RAG + LangChain + ChromaDB) |
+| 🌐 | [**Campus Social**](https://github.com/moezmustafa/campus-social) | Full-stack MERN social network with auth, posts and friends · [try it](https://social-media-site-xi.vercel.app) |
 | 👁️ | [**BlinkCode**](https://github.com/moezmustafa/blink-to-text) | Blink or tap Morse code and watch it become text live · [try it](https://moezmustafa.github.io/blink-to-text/) |
-| 🔗 | [**Link Saver PWA**](https://github.com/moezmustafa/Link-Saver-PWA) | For people with 400 open tabs. Install it, save it, close the tab · [try it](https://moezmustafa.github.io/Link-Saver-PWA/) |
-| 🎓 | [**BLINK**](https://github.com/moezmustafa/DBMS---BLINK) | A social network just for my university · [bulink.social](https://bulink.social) |
-| 🧠 | [**No-Code ML Workshop**](https://github.com/moezmustafa/-NoCodeML-Session) | Train an image classifier without writing a line of code (Azure Custom Vision) |
-| 🍄 | [**Mario Clone + Sprite Mapper**](https://github.com/moezmustafa/Super-Mario-Clone-Spritesheet-mapper) | Built a platformer in C++, then a tool to slice sprite sheets for it |
-| 📊 | [**Algorithm Visualizer**](https://github.com/moezmustafa/Algorithm_Viuslizer) | Watch sorting algorithms dance (C++ + raylib) |
+| 🔗 | [**Link Saver PWA**](https://github.com/moezmustafa/link-saver-pwa) | For people with 400 open tabs. Install it, save it, close the tab · [try it](https://moezmustafa.github.io/link-saver-pwa/) |
+| 🎓 | [**BLINK**](https://github.com/moezmustafa/blink-social) | A social network just for my university · [try it](https://moezmustafa.github.io/blink-social/) |
+| 🧠 | [**No-Code ML Workshop**](https://github.com/moezmustafa/no-code-ml-workshop) | Train an image classifier without writing a line of code (Azure Custom Vision) |
+| 🍄 | [**Mario Sprite Engine**](https://github.com/moezmustafa/mario-sprite-engine) | Built a platformer in C++, then a tool to slice sprite sheets for it |
+| 📊 | [**Algorithm Visualizer**](https://github.com/moezmustafa/algorithm-visualizer) | Watch sorting algorithms and data structures dance (C++ + raylib) |
 
 ---
 
