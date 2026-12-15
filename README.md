@@ -1,74 +1,79 @@
-<h1 align="center">Hi, I'm Moeez Mustafa 👋</h1>
+<h1 align="center">Moeez Mustafa</h1>
+
 <p align="center">
-  <em>Designer turned Programmer • Full-Stack Developer • Open-Source Enthusiast</em>
+  <strong>Cloud-Native & AI Security Engineer · Community Builder · Designer</strong><br/>
+  KubeCon + CloudNativeCon Program Committee · GDG & Kubernetes Community Days Organizer · Microsoft Student Ambassador
+</p>
+
+<p align="center">
+  <a href="https://moeezmustafa.com"><img src="https://img.shields.io/badge/Website-moeezmustafa.com-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/moeezmustafa"><img src="https://img.shields.io/badge/LinkedIn-moeezmustafa-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.credly.com/users/moeez-mustafa"><img src="https://img.shields.io/badge/Credly-Badges-FF6B00?style=flat-square&logo=credly&logoColor=white" alt="Credly"/></a>
+  <a href="https://moezmustafa.medium.com"><img src="https://img.shields.io/badge/Medium-Articles-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="https://topmate.io/moeez"><img src="https://img.shields.io/badge/Topmate-Book%20a%20session-E44332?style=flat-square" alt="Topmate"/></a>
 </p>
 
 ---
 
-## 🚀 About Me
-- 💻 **Developer & Designer** – bridging creativity and code, specializing in automation, full-stack front-end, and C++/Python development.  
-- 🎯 **Philosophy** – I learn by **building**. Every project is a chance to refine skills, solve real problems, and contribute back.  
-- 🌍 **Polyglot Programmer** – from scripting to system-level coding, I believe in adaptability across languages and stacks.  
-- 🎹 When I code, it feels like playing the piano — each keystroke a note, and the software the music.  
+### About
+
+I work at the intersection of **cloud-native infrastructure, applied AI and security**, and I've spent years building the communities around them.
+
+- **Building [SIEMPHONY](https://www.linkedin.com/in/moeezmustafa):** SIEM automation on **Wazuh + LLMs + real-time threat intelligence** that detects anomalies and auto-generates custom detection rules with minimal analyst input. Built in public.
+- **Program Committee, KubeCon + CloudNativeCon:** China 2025, Japan 2025 and Europe 2026. I review and select talks for the CNCF's flagship conference.
+- **Community leadership:** Lead Organizer of **GDG Nicosia**, organizer of **KCD Texas**, and previously Head Organizer of **KCD Lahore** and Lead Organizer of **GDG Cloud Lahore**. These communities have reached **30,000+ developers**.
+- **Microsoft Student Ambassador (Beta):** founded a 1,000+ member Microsoft club, led 35+ students to a Hacktoberfest win, and coach the Azure Responsible AI workshop.
+- **Designer at heart:** UX lead for community events and products, from brand identity to responsive web design.
 
 ---
 
-## 🛠 Tech Stack
-**Languages & Frameworks**  
-![C++](https://img.shields.io/badge/C++-00599C.svg?logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB.svg?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB.svg?logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933.svg?logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59.svg?logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b.svg?logo=mongodb&logoColor=white)
+### Featured work
 
-**Tools & Platforms**  
-![Linux](https://img.shields.io/badge/Linux-FCC624.svg?logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032.svg?logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED.svg?logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E.svg?logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white)
-
----
-[![An image of @moezmustafa4's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/moezmustafa4)](https://holopin.io/@moezmustafa4)
+| Project | What it is | Stack |
+|---|---|---|
+| [**DocDialogue**](https://github.com/moezmustafa/DocDialogue) | Chat with your documents (PDF/DOCX/TXT) through retrieval-augmented generation | Python · LangChain · ChromaDB · Hugging Face |
+| [**BlinkCode**](https://github.com/moezmustafa/blink-to-text) | Real-time Morse decoder that turns blinks or taps into text through a trie, with live path tracing · [demo](https://moezmustafa.github.io/blink-to-text/) | JavaScript |
+| [**Link Saver PWA**](https://github.com/moezmustafa/Link-Saver-PWA) | Installable, offline-first link manager with cloud sync · [demo](https://moezmustafa.github.io/Link-Saver-PWA/) | PWA · Firebase |
+| [**BLINK**](https://github.com/moezmustafa/DBMS---BLINK) | Campus-only social network · [bulink.social](https://bulink.social) | HTML · CSS · JS |
+| [**University Social Platform**](https://github.com/moezmustafa/SOCIAL-MEDIA-SITE) | Full-stack social platform for students and faculty | MongoDB · Express · React · Node |
+| [**No-Code ML Workshop**](https://github.com/moezmustafa/-NoCodeML-Session) | Hands-on session training vision models with Azure Custom Vision | Azure AI |
+| [**Algorithm Visualizer**](https://github.com/moezmustafa/Algorithm_Viuslizer) | Step-by-step algorithm visualizer, written alongside a blog series | C++ · raylib |
+| [**Mario Clone + Sprite Mapper**](https://github.com/moezmustafa/Super-Mario-Clone-Spritesheet-mapper) | Platformer game plus a sprite-sheet slicing and tile-mapping tool | C++ · SFML |
 
 ---
 
-## ✍️ Blog Posts
-- [Free Website Hosting with GitHub Pages](https://moezmustafa.medium.com/free-website-hosting-with-github-pages-4ebeedbd8d82)  
-- [Build a Website in 20min: React Bricks](https://moezmustafa.medium.com/react-bricks-create-a-site-in-20min-448be5ec1df4)  
-- [Bash Scripting: Get Started](https://moezmustafa.medium.com/bash-scripting-get-started-89d5e3756cc9)  
-- [JavaScript Versions: ES6 and Before](https://moezmustafa.medium.com/javascript-versions-es6-and-before-4182e8a43626)  
-- [Learned Git/GitHub in 3 Days](https://moezmustafa.medium.com/learned-git-github-in-3-days-b1eb3deca0da)  
-- [Rubber Ducky Method](https://moezmustafa.medium.com/rubber-ducky-method-f80907a83853)  
+### Tech
 
----
-
-## 🏆 Achievements
-- 🎉 Active in **Hacktoberfest** and open-source contributions.  
-- 🥇 [Holopin Badges](https://holopin.io/@moezmustafa4) showcase ongoing community involvement.  
-- 🌱 Preparing to **crack GSoC** with focused learning and projects.  
-
----
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=moezmustafa&theme=tokyonight&show_icons=true" height="150"/> 
-  <img src="https://streak-stats.demolab.com?user=moezmustafa&theme=tokyonight&hide_border=true" height="150"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,azure,gcp,linux,bash,python,ts,js,react,nodejs,mongodb,firebase,cpp,git,githubactions,figma&perline=17" alt="Tech stack"/>
 </p>
 
+**Focus areas:** Kubernetes & cloud-native · SIEM / SOC automation (Wazuh) · LLMs & RAG · Responsible AI · Full-stack web · UX design
+
 ---
 
-## 🌐 Connect with Me
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2.svg?logo=twitter&logoColor=white)](https://twitter.com/acecornball)
-[![DEV.to](https://img.shields.io/badge/dev.to-0A0A0A.svg?logo=dev.to&logoColor=white)]()
-[![Hashnode](https://img.shields.io/badge/Hashnode-2962FF.svg?logo=hashnode&logoColor=white)]()
-[![Spotify](https://img.shields.io/badge/Spotify-1ED760.svg?logo=spotify&logoColor=white)](https://open.spotify.com/user/moeez.mustafa)
+### Recognition
+
+- **KubeCon + CloudNativeCon Program Committee:** China 2025 · Japan 2025 · Europe 2026 (The Linux Foundation)
+- **Kubernetes Community Days:** 2024 Organizer · 2023 Program Committee (The Linux Foundation)
+- **Microsoft Student Ambassador:** 2025 & 2026 · Cloud Skills Challenge Event Host · Azure Responsible AI Workshop Coach
+- **McKinsey.org Forward Program:** graduate, and founder of a 400+ member peer-learning community
+- **2× LinkedIn Top Voice**
+- Open-source contributor: **FOSSASIA**, **Hacktoberfest** (2021–2025)
+
+<a href="https://holopin.io/@moezmustafa4"><img src="https://holopin.me/moezmustafa4" alt="Moeez's Holopin badges" width="100%"/></a>
+
+---
+
+### Writing
+
+- [Free Website Hosting with GitHub Pages](https://moezmustafa.medium.com/free-website-hosting-with-github-pages-4ebeedbd8d82)
+- [Bash Scripting: Get Started](https://moezmustafa.medium.com/bash-scripting-get-started-89d5e3756cc9)
+- [Build a Website in 20 Minutes with React Bricks](https://moezmustafa.medium.com/react-bricks-create-a-site-in-20min-448be5ec1df4)
+- [JavaScript Versions: ES6 and Before](https://moezmustafa.medium.com/javascript-versions-es6-and-before-4182e8a43626)
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=moezmustafa" alt="Profile Views"/> • 
-  <a href="https://github.com/moezmustafa?tab=followers"><img src="https://img.shields.io/github/followers/moezmustafa?label=Followers&style=social" alt="GitHub Followers"/></a>
+  <sub>Open to collaborations on cloud-native security, AI tooling and developer communities. Reach out on <a href="https://www.linkedin.com/in/moeezmustafa">LinkedIn</a>.</sub>
 </p>
