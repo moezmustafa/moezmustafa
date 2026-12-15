@@ -46,7 +46,7 @@
 | ☸️ | [**kube-cost-lens**](https://github.com/moezmustafa/kube-cost-lens) | See what each Kubernetes namespace costs and how much of it sits idle. Zero-dependency CLI + dashboard |
 | 🎤 | [**cfp-kit**](https://github.com/moezmustafa/cfp-kit) | Fair CFP review scoring and an agenda + speakers site generator, built from running real conferences |
 | 💬 | [**DocDialogue**](https://github.com/moezmustafa/DocDialogue) | Talk to your PDFs and they talk back (RAG + LangChain + ChromaDB) |
-| 🌐 | [**Campus Social**](https://github.com/moezmustafa/campus-social) | Full-stack MERN social network with auth, posts and friends · [try it](https://social-media-site-xi.vercel.app) |
+| 🌐 | [**Campus Social**](https://github.com/moezmustafa/campus-social) | Full-stack MERN social network with auth, posts and friends |
 | 👁️ | [**BlinkCode**](https://github.com/moezmustafa/blink-to-text) | Blink or tap Morse code and watch it become text live · [try it](https://moezmustafa.github.io/blink-to-text/) |
 | 🔗 | [**Link Saver PWA**](https://github.com/moezmustafa/link-saver-pwa) | For people with 400 open tabs. Install it, save it, close the tab · [try it](https://moezmustafa.github.io/link-saver-pwa/) |
 | 🎓 | [**BLINK**](https://github.com/moezmustafa/blink-social) | A social network just for my university · [try it](https://moezmustafa.github.io/blink-social/) |
