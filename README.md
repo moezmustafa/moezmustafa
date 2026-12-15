@@ -1,90 +1,122 @@
-<h1 align="center">Hey, I'm Moeez 👋</h1>
+<a href="https://moeezmustafa.com"><img src="assets/hero.svg" width="100%" alt="Hey there, I'm Moeez Mustafa: designer turned programmer, Kubernetes nerd, community builder"/></a>
 
 <p align="center">
-  <a href="https://moeezmustafa.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Designer+turned+programmer+%F0%9F%8E%A8%E2%86%92%F0%9F%92%BB;Kubernetes+%26+cloud-native+nerd+%E2%98%B8%EF%B8%8F;Community+builder+(30k%2B+devs+and+counting);Fueled+by+chilled+lattes+%E2%98%95" alt="Typing intro"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://moeezmustafa.com"><img src="https://img.shields.io/badge/moeezmustafa.com-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://moeezmustafa.com"><img src="https://img.shields.io/badge/🌐_moeezmustafa.com-1b1036?style=for-the-badge" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/moeezmustafa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://moezmustafa.medium.com"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://topmate.io/moeez"><img src="https://img.shields.io/badge/Topmate-Let's%20chat-E44332?style=for-the-badge" alt="Topmate"/></a>
+  <a href="https://www.credly.com/users/moeez-mustafa"><img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/></a>
+  <a href="https://topmate.io/moeez"><img src="https://img.shields.io/badge/☕_Book_a_chat-E44332?style=for-the-badge" alt="Topmate"/></a>
 </p>
 
----
+<br/>
 
-<img align="right" src="main.gif" width="300" alt="Illustration of a typing developer"/>
+<img src="assets/h-about.svg" width="100%" alt="A little about me"/>
 
-### 🧑‍🎨 A little about me
+<img align="right" src="assets/gifs/main.gif" width="300" alt="Illustration of a typing developer"/>
 
-- 🎨 Started as a **designer** and fell down the code rabbit hole. Now I do both, and I won't pick one.
-- ☸️ I love **Kubernetes & cloud-native**. I sit on the **KubeCon + CloudNativeCon Program Committee** (China & Japan '25, Europe '26)
-- 🎪 I throw developer parties: **GDG Nicosia** lead, **KCD Texas** organizer, and formerly **KCD Lahore** & **GDG Cloud Lahore**
-- 🤖 I tinker with **AI**: RAG apps, LLM side projects, and coaching **Responsible AI** workshops for Microsoft
-- 🎓 **Microsoft Student Ambassador**. I started a club that grew to 1,000+ members and dragged 35 students through Hacktoberfest (they won 🏆)
-- 📸 Former photography dreamer. Now I sneak photos onto **Unsplash**
-- ♟️ Off the keyboard: **chess**, **philosophy** and a dangerously high number of **chilled lattes** ☕
+```yaml
+moeez:
+  started_as:   "designer 🎨, then fell down the code rabbit hole 🕳️"
+  now:          "both. refuses to pick one."
+  loves:        [kubernetes, cloud-native, AI side-quests, pixel-perfect UI]
+  building:     [kube-cost-lens ☸️, cfp-kit 🎤]
+  day_job_ish:  "throwing developer parties"
+  hangs_out_at: [GDG Nicosia (lead), KCD Texas, KubeCon Program Committee]
+  fun_fact:     "grew a uni club to 1,000+ members & won Hacktoberfest with 35 students 🏆"
+  off_keyboard: [chess ♟️, philosophy 📚, unsplash photography 📸]
+  powered_by:   "an irresponsible number of chilled lattes ☕"
+```
 
 <br clear="right"/>
 
----
+<details>
+<summary><b>🎪 The community side-quest log (click me)</b></summary>
+<br/>
 
-### 🛠️ Toys I play with
+| When | Where | What I did |
+|---|---|---|
+| 2025–26 | **KubeCon + CloudNativeCon** | Program Committee for 🇨🇳 China '25, 🇯🇵 Japan '25 and 🇪🇺 Europe '26. I help pick the talks |
+| 2024 → | **GDG Nicosia** 🇨🇾 | Lead Organizer |
+| 2024 → | **KCD Texas** 🤠 | Organizer |
+| 2023–24 | **KCD Lahore** & **GDG Cloud Lahore** 🇵🇰 | Head Organizer, plus Head of UX & Design |
+| 2023 → | **Microsoft Student Ambassadors** | Founded a 1,000+ member club, Responsible AI coach |
+| 2024 | **McKinsey.org Forward** | Graduated, and started a 400+ member study circle |
+| 2021 → | **Hacktoberfest · FOSSASIA** | Open-source PRs, plus a lot of T-shirts 👕 |
+
+All together these communities have reached **30,000+ developers**.
+
+</details>
+
+<br/>
+
+<img src="assets/h-toys.svg" width="100%" alt="Toys I play with"/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kubernetes,docker,azure,gcp,linux,python,ts,js,react,nodejs,firebase,mongodb,cpp,git,figma,ps,ai&perline=9" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,azure,gcp,linux,python,ts,js,react&theme=dark" alt="Kubernetes, Docker, Azure, GCP, Linux, Python, TypeScript, JavaScript, React"/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,firebase,mongodb,cpp,git,githubactions,figma,ps,ai&theme=dark" alt="Node.js, Firebase, MongoDB, C++, Git, GitHub Actions, Figma, Photoshop, Illustrator"/>
 </p>
 
----
+<br/>
 
-### 🚀 Things I've built
+<img src="assets/h-built.svg" width="100%" alt="Things I've built"/>
 
-| | Project | The pitch |
-|---|---|---|
-| ☸️ | [**kube-cost-lens**](https://github.com/moezmustafa/kube-cost-lens) | See what each Kubernetes namespace costs and how much of it sits idle. Zero-dependency CLI + dashboard |
-| 🎤 | [**cfp-kit**](https://github.com/moezmustafa/cfp-kit) | Fair CFP review scoring and an agenda + speakers site generator, built from running real conferences |
-| 💬 | [**DocDialogue**](https://github.com/moezmustafa/DocDialogue) | Talk to your PDFs and they talk back (RAG + LangChain + ChromaDB) |
-| 🌐 | [**Campus Social**](https://github.com/moezmustafa/campus-social) | Full-stack MERN social network with auth, posts and friends |
-| 👁️ | [**BlinkCode**](https://github.com/moezmustafa/blink-to-text) | Blink or tap Morse code and watch it become text live · [try it](https://moezmustafa.github.io/blink-to-text/) |
-| 🔗 | [**Link Saver PWA**](https://github.com/moezmustafa/link-saver-pwa) | For people with 400 open tabs. Install it, save it, close the tab · [try it](https://moezmustafa.github.io/link-saver-pwa/) |
-| 🎓 | [**BLINK**](https://github.com/moezmustafa/blink-social) | A social network just for my university · [try it](https://moezmustafa.github.io/blink-social/) |
-| 🧠 | [**No-Code ML Workshop**](https://github.com/moezmustafa/no-code-ml-workshop) | Train an image classifier without writing a line of code (Azure Custom Vision) |
-| 🍄 | [**Mario Sprite Engine**](https://github.com/moezmustafa/mario-sprite-engine) | Built a platformer in C++, then a tool to slice sprite sheets for it |
-| 📊 | [**Algorithm Visualizer**](https://github.com/moezmustafa/algorithm-visualizer) | Watch sorting algorithms and data structures dance (C++ + raylib) |
+<p align="center">
+  <a href="https://github.com/moezmustafa/kube-cost-lens"><img src="assets/cards/kube-cost-lens.svg" width="49%" alt="kube-cost-lens"/></a>
+  <a href="https://github.com/moezmustafa/cfp-kit"><img src="assets/cards/cfp-kit.svg" width="49%" alt="cfp-kit"/></a>
+  <a href="https://github.com/moezmustafa/DocDialogue"><img src="assets/cards/DocDialogue.svg" width="49%" alt="DocDialogue"/></a>
+  <a href="https://github.com/moezmustafa/campus-social"><img src="assets/cards/campus-social.svg" width="49%" alt="campus-social"/></a>
+  <a href="https://github.com/moezmustafa/blink-to-text"><img src="assets/cards/blink-to-text.svg" width="49%" alt="blink-to-text"/></a>
+  <a href="https://github.com/moezmustafa/algorithm-visualizer"><img src="assets/cards/algorithm-visualizer.svg" width="49%" alt="algorithm-visualizer"/></a>
+  <a href="https://github.com/moezmustafa/mario-sprite-engine"><img src="assets/cards/mario-sprite-engine.svg" width="49%" alt="mario-sprite-engine"/></a>
+  <a href="https://github.com/moezmustafa/no-code-ml-workshop"><img src="assets/cards/no-code-ml-workshop.svg" width="49%" alt="no-code-ml-workshop"/></a>
+</p>
 
----
+<p align="center"><sub>More: <a href="https://github.com/moezmustafa/xr-spectrum">🕶️ XR Spectrum</a> · <a href="https://github.com/moezmustafa/blink-social">🔗 BLINK</a> · <a href="https://github.com/moezmustafa/link-saver-pwa">📲 PWA Starter</a> · <a href="https://github.com/moezmustafa?tab=repositories">all repos →</a></sub></p>
 
-### 🏅 Shiny things
+<br/>
 
-- 🎤 **KubeCon + CloudNativeCon Program Committee:** China 2025 · Japan 2025 · Europe 2026
-- ☸️ **Kubernetes Community Days:** Organizer 2024 · Program Committee 2023
-- 🪟 **Microsoft Student Ambassador** 2025 & 2026 · Azure Responsible AI Coach · Cloud Skills Challenge Host
-- 📘 **McKinsey.org Forward** graduate, and I started a 400+ member study community for it
-- 💼 **2× LinkedIn Top Voice**
-- 🎃 Hacktoberfest regular since 2021 · open-source contributor at **FOSSASIA**
+<img src="assets/h-shiny.svg" width="100%" alt="Shiny things"/>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/KubeCon_Program_Committee-China_'25_·_Japan_'25_·_Europe_'26-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/><br/>
+  <img src="https://img.shields.io/badge/Microsoft_Student_Ambassador-2025_·_2026-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure_Responsible_AI-Coach-5C2D91?style=for-the-badge&logo=microsoftazure&logoColor=white"/><br/>
+  <img src="https://img.shields.io/badge/KCD-Organizer_'24_·_PC_'23-1d4ed8?style=for-the-badge&logo=cncf&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn_Top_Voice-2×-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/McKinsey.org-Forward_Graduate-051C2C?style=for-the-badge"/>
+</p>
+
+<p align="center"><sub>🎟️ My sticker collection from open source:</sub></p>
 <a href="https://holopin.io/@moezmustafa4"><img src="https://holopin.me/moezmustafa4" alt="Moeez's Holopin badges" width="100%"/></a>
 
----
+<br/>
 
-### ✍️ I sometimes write things
+<img src="assets/h-write.svg" width="100%" alt="Stuff I wrote"/>
 
-- [Free Website Hosting with GitHub Pages](https://moezmustafa.medium.com/free-website-hosting-with-github-pages-4ebeedbd8d82)
-- [Bash Scripting: Get Started](https://moezmustafa.medium.com/bash-scripting-get-started-89d5e3756cc9)
-- [Build a Website in 20 Minutes with React Bricks](https://moezmustafa.medium.com/react-bricks-create-a-site-in-20min-448be5ec1df4)
-- [The Rubber Ducky Method](https://moezmustafa.medium.com/rubber-ducky-method-f80907a83853) 🦆
+| | |
+|---|---|
+| 🚀 [Free Website Hosting with GitHub Pages](https://moezmustafa.medium.com/free-website-hosting-with-github-pages-4ebeedbd8d82) | 🐚 [Bash Scripting: Get Started](https://moezmustafa.medium.com/bash-scripting-get-started-89d5e3756cc9) |
+| ⚡ [A Website in 20 Minutes with React Bricks](https://moezmustafa.medium.com/react-bricks-create-a-site-in-20min-448be5ec1df4) | 🦆 [The Rubber Ducky Method](https://moezmustafa.medium.com/rubber-ducky-method-f80907a83853) |
 
----
+<br/>
 
-<img align="left" src="wave.gif" width="160" alt="High five"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moezmustafa/moezmustafa/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moezmustafa/moezmustafa/output/snake.svg"/>
+  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/moezmustafa/moezmustafa/output/snake.svg" width="100%"/>
+</picture>
 
-**Wanna build something, run a meetup, or argue about chess openings?**
-My DMs on [LinkedIn](https://www.linkedin.com/in/moeezmustafa) are open. Bring ideas (and coffee).
+<img src="assets/h-hello.svg" width="100%" alt="Say hello"/>
+
+<img align="left" src="assets/gifs/wave.gif" width="190" alt="High five"/>
+
+**Wanna build something, run a meetup, or argue about chess openings?** 🤝
+
+My DMs on [**LinkedIn**](https://www.linkedin.com/in/moeezmustafa) are open, or [**book a chat**](https://topmate.io/moeez).
+Bring ideas. Coffee optional, but appreciated ☕
 
 <br clear="left"/>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=moezmustafa&color=6C63FF&style=flat-square&label=visitors" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=moezmustafa&color=8b5cf6&style=for-the-badge&label=visitors+who+said+hi" alt="Profile views"/>
 </p>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+    <clipPath id="r"><rect width="480" height="250" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .h { font: 800 30px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #fff; }
+    .b { font: 500 17px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #ffffff; opacity: .92; }
+    .c { font: 600 12.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #fff; }
+    @keyframes bob { 0%,100% { transform: translateY(0) rotate(-6deg) } 50% { transform: translateY(-8px) rotate(6deg) } }
+    .gl { transform-box: fill-box; transform-origin: center; animation: bob 4s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="480" height="250" fill="url(#g)"/>
+    <circle cx="430" cy="40" r="90" fill="#fff" opacity=".08"/>
+    <circle cx="470" cy="230" r="60" fill="#fff" opacity=".06"/>
+    <text x="402" y="88" font-size="52" text-anchor="middle" class="gl">👁️</text>
+    <text x="28" y="72" class="h">BlinkCode</text>
+    <text x="28" y="118" class="b">Tap dots &amp; dashes, watch them walk a Morse</text><text x="28" y="142" class="b">trie and turn into letters in real time.</text>
+    <rect x="28" y="200" width="90" height="26" rx="13" fill="#ffffff" opacity=".16"/><text x="73" y="218" text-anchor="middle" class="c">JavaScript</text><rect x="126.0" y="200" width="44" height="26" rx="13" fill="#ffffff" opacity=".16"/><text x="148" y="218" text-anchor="middle" class="c">Trie</text><rect x="178.4" y="200" width="113" height="26" rx="13" fill="#ffffff" opacity=".16"/><text x="235" y="218" text-anchor="middle" class="c">Accessibility</text>
+  </g>
+</svg>
